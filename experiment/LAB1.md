@@ -37,3 +37,5 @@ Write and execute foundational Python programs demonstrating: (1) Hello World, (
 Executed core Python programming constructs including arithmetic operations, data types, list manipulations, loops, conditional branching, user-defined functions, file I/O, and exception handling.
 
 ---
+
+Link to Lab file [Colab Link](https://colab.research.google.com/drive/180De_Xa1jGPr9qnTUQJ0Bgv5X1s0Kweg?usp=sharing)
