@@ -1,5 +1,3 @@
----
-
 ## Experiment 2: Introducing Different Libraries of Python (`NumPy`, `SymPy`, `Matplotlib`)
 
 ### Aim
@@ -37,15 +35,6 @@ Introduce the scientific Python libraries `NumPy`, `SymPy`, and `Matplotlib` as 
 <img width="658" height="233" alt="image" src="https://github.com/user-attachments/assets/d2d2ba9c-55cd-46cd-8429-ee651288c12a" />
 
 <img width="619" height="119" alt="image" src="https://github.com/user-attachments/assets/e75e36f7-e751-42df-a1df-076ca1bbb12b" />
-
-
-
-
-
-
-
-
-
 
 ### Result and Discussion
 Practiced vectorized array creation, slicing, and broadcasting in `NumPy`, exact symbolic differentiation, integration, limits, and series expansions in `SymPy`, and scientific plotting in `Matplotlib`.
