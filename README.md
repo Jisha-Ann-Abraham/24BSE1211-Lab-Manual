@@ -1,19 +1,4 @@
----
-title: "24BSE1211-A: Vector Calculus and Differential Equations"
-subtitle: "Interactive Theory-Companion & Computational Mathematics Manual (Civil & Mechanical Engineering)"
-author: "Department of Mathematics | Saintgits College of Engineering (Autonomous)"
-date: last-modified
-format:
-  html:
-    theme: cosmo
-    toc: true
-    toc-depth: 3
-    toc-location: left
-    number-sections: false
-    code-copy: true
-filters:
-  - pyodide
----
+
 
 ## Institutional Overview & Course Outcomes {.unnumbered}
 
