@@ -28,6 +28,8 @@ Write and execute foundational Python programs demonstrating: (1) Hello World, (
 
 <img width="563" height="260" alt="image" src="https://github.com/user-attachments/assets/21893380-f90c-4889-bf5d-dc82bfdd5af2" />
 
+<img width="671" height="266" alt="image" src="https://github.com/user-attachments/assets/7f47092b-91e6-4725-8526-b42ed1fc2e01" />
+
 ### Result and Discussion
 Executed core Python programming constructs including arithmetic operations, data types, list manipulations, loops, conditional branching, user-defined functions, file I/O, and exception handling.
 
